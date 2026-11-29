@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "1.3",
-    "generatedAt": "2026-11-22T05:11:19.598Z",
+    "generatedAt": "2026-11-29T05:43:02.721Z",
     "sourceUrl": "https://github.com/w3c/aria",
     "specUrl": "https://w3c.github.io/aria/"
   },
@@ -903,7 +903,7 @@
     },
     "banner": {
       "name": "banner",
-      "description": "A landmark that contains mostly site-oriented content, rather than page-specific content. Site-oriented content typically includes things such as the logo or identity of the site sponsor, and a site-specific search tool. A banner usually appears at the top of the page and typically spans the full width. Assistive technologies SHOULD enable users to quickly navigate to elements with role banner. [=user agents=] SHOULD treat elements with role banner as navigational landmarks. [=user agents=] MAY enable users to quickly navigate to elements with role banner. The author SHOULD mark no more than one element on a page with the banner role. Because document and application elements can be nested in the DOM, they can have multiple banner elements as DOM descendants, assuming each of those is associated with different document nodes, either by a DOM nesting (e.g., document within document) or by use of the aria-owns attribute.",
+      "description": "A landmark that contains mostly site-oriented content, rather than page-specific content. Site-oriented content typically includes things such as the logo or identity of the site sponsor, and a site-specific search tool. A banner usually appears at the top of the page and typically spans the full width. Assistive technologies SHOULD enable users to quickly navigate to elements with role banner. [=user agents=] SHOULD treat elements with role banner as navigational landmarks. [=user agents=] MAY enable users to quickly navigate to elements with role banner. The author SHOULD mark no more than one element on a page with the banner role. Because document and application elements can be nested in the DOM, a single page can have multiple banner elements as DOM descendants, assuming each instance of the banner role is associated with a different nested document node. The association can be made either by a DOM nesting (e.g., banner within document) or by use of the aria-owns attribute.",
       "isAbstract": false,
       "superclassRoles": [
         "landmark"
@@ -4025,7 +4025,7 @@
     },
     "contentinfo": {
       "name": "contentinfo",
-      "description": "A landmark that contains information about the parent document. Examples of information included in this region of the page are copyrights and links to privacy statements. Assistive technologies SHOULD enable users to quickly navigate to elements with role contentinfo. [=user agents=] SHOULD treat elements with role contentinfo as navigational landmarks. [=user agents=] MAY enable users to quickly navigate to elements with role contentinfo. The author SHOULD mark no more than one element on a page with the contentinfo role. Because document and application elements can be nested in the DOM, they can have multiple contentinfo elements as DOM descendants, assuming each of those is associated with different document nodes, either by a DOM nesting (e.g., document within document) or by use of the aria-owns attribute.",
+      "description": "A landmark that contains information about the parent document. Examples of information included in this region of the page are copyrights and links to privacy statements. Assistive technologies SHOULD enable users to quickly navigate to elements with role contentinfo. [=user agents=] SHOULD treat elements with role contentinfo as navigational landmarks. [=user agents=] MAY enable users to quickly navigate to elements with role contentinfo. The author SHOULD mark no more than one element on a page with the contentinfo role. Because document and application elements can be nested in the DOM, a single page can have multiple contentinfo elements as DOM descendants, assuming each instance of the contentinfo role is associated with a different nested document node. The association can be made either by a DOM nesting (e.g., contentinfo within document) or by use of the aria-owns attribute.",
       "isAbstract": false,
       "superclassRoles": [
         "landmark"
@@ -7365,7 +7365,7 @@
     },
     "image": {
       "name": "image",
-      "description": "A container for a collection of [=elements=] that form an image. See synonym img. An img can contain captions and descriptive text, as well as multiple image files that when viewed together give the impression of a single image. An img represents a single graphic within a document, whether or not it is formed by a collection of drawing objects. In order for an element with a role of img to be perceivable, authors MUST provide the element with an accessible name. This can be done using the aria-label or aria-labelledby attribute. Note regarding the ARIA 1.3 image role. The image role was added to ARIA in version 1.3 as a synonym of the ARIA 1.0 img role. The image role improves syntactic consistency with the names of other roles, which are complete words or concatenations of complete words.",
+      "description": "A container for a collection of [=elements=] that form an image. See synonym img. An element with role image can contain captions and descriptive text, as well as multiple image files that when viewed together give the impression of a single image. An element with role image represents a single graphic within a document, whether or not it is formed by a collection of drawing objects. In order for an element with a role image to be perceivable, authors MUST provide the element with an accessible name. This can be done using the aria-label or aria-labelledby attribute. Note regarding the ARIA 1.3 image role. The image role was added to ARIA in version 1.3 as a synonym of the ARIA 1.0 img role. The image role improves syntactic consistency with the names of other roles, which are complete words or concatenations of complete words.",
       "isAbstract": false,
       "superclassRoles": [
         "section"
@@ -9344,7 +9344,7 @@
     },
     "main": {
       "name": "main",
-      "description": "A landmark containing the main content of a document. This marks the content that is directly related to or expands upon the central topic of the document. The main role is a non-obtrusive alternative for \"skip to main content\" links, where the navigation option to go to the main content (or other landmarks) is provided by assistive technologies, or by a user agent or browser extension, through a keyboard shortcut or UI feature such as a side panel or dialog. Assistive technologies SHOULD enable users to quickly navigate to elements with role main. [=user agents=] SHOULD treat elements with role main as navigational landmarks. [=user agents=] MAY enable users to quickly navigate to elements with role main. The author SHOULD mark no more than one element on a page with the main role. Because document and application elements can be nested in the DOM, they can have multiple main elements as DOM descendants, assuming each of those is associated with different document nodes, either by a DOM nesting (e.g., document within document) or by use of the aria-owns attribute.",
+      "description": "A landmark containing the main content of a document. This marks the content that is directly related to or expands upon the central topic of the document. The main role is a non-obtrusive alternative for \"skip to main content\" links, where the navigation option to go to the main content (or other landmarks) is provided by assistive technologies, or by a user agent or browser extension, through a keyboard shortcut or UI feature such as a side panel or dialog. Assistive technologies SHOULD enable users to quickly navigate to elements with role main. [=user agents=] SHOULD treat elements with role main as navigational landmarks. [=user agents=] MAY enable users to quickly navigate to elements with role main. The author SHOULD mark no more than one element on a page with the main role. Because document and application elements can be nested in the DOM, a single page can have multiple main elements as DOM descendants, assuming each instance of the main role is associated with a different nested document node. The association can be made either by a DOM nesting (e.g., main within document) or by use of the aria-owns attribute.",
       "isAbstract": false,
       "superclassRoles": [
         "landmark"
